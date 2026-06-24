@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--<link href="style.css">-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grecian's Lodge</title>
+    <link href="styles.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #FFFFFF;
+            color: #000000;
+            padding:5px;
+            text-align: center;
+            font-size: 20px;
+        } 
+
+        nav {
+            background: #D9D9D9;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+               nav a {
+            color: #000000;
+            text-decoration: none;
+            margin: 0 45px;
+            font-weight: bold;
+            font-size: large
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color:#491c02
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #304352;
+            color: white;
+
+        }
+        button {
+            padding: 10px 15px;
+            background: #00c3ff;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0099cc;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Grecian's Lodge</h1>
+    </header>
+    <nav>
+        <ul >
+        <li class="nav-item"><a href="index.html">HOME</a></li>
+        <li class="nav-item"><a href="menu.html">MENU</a></li>
+        <li class="nav-item"><a href="services.html">SERVICES</a></li>
+        <li class="nav-item"><a href="about.html">ABOUT</a></li>
+        <li class="nav-item"><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+    <section style="display:flex; align-items:center; justify-content:left; gap:0px; padding:50px 20px; flex-wrap:wrap; text-align:justify;">
+        <div>
+            <h1 style="font: size 35px;; margin-bottom:12px; margin-left:25px; font-family: K2D; font-weight: bold;">Main Dishes</h1>
+            <!--Steak Combo-->
+            <div style="background:#D9D9D9; margin:0 40px 30px 40px; border-radius:20px; padding:25px; display:flex; align-items:center; gap:25px;">
+                <img class="menu-image" src="images/steak.png" alt="Steak" width="220" style="border-radius: 15px; object-fit:cover">
+                <div style="flex:1;">
+                    <div style="font-size:35px; font-weight:6px; margin-bottom:10px; font-family: K2D; padding-top:40px">STEAK COMBO</div>
+                        <div style="font-size:16px; max-width:500px; line-height:1.5; font-family: K2D;">
+                            A4 Wagyu Beef cut neatly, and cooked medium-rare, topped with potatoes on the side, with our signature chimichuri.
+                        </div>  
+                        <div style="font-size:35px; margin-top:40px; font-family: K2D; text-align: right;">Php 455</div>
+                    </div>  
+                </div>
+            </div>
+            <!--Pasta Alfredo-->
+            <div style="background:#D9D9D9; margin:0 40px 40px 40px; border-radius:20px; padding:25px; display:flex; align-items:center; gap:25px; justify-content:space-between;">
+                <div style="flex:1;">   
+                    <div style="font-size:35px; font-weight:6px; margin-bottom:10px; font-family: K2D; padding-top:40px">PASTA ALFREDO</div>
+                        <div style="font-size:16px; max-width:500px; line-height:1.5; font-family: K2D;">
+                            Alfredo pasta mixed with cheese, pesto, and lemon zest.
+                        </div>
+                        <div style="font-size:35px; margin-top:40px; font-family: K2D; text-align: left;">Php 325</div>
+                </div>
+                <img class="menu-image" src="images/pasta.png" alt="Pasta" width="220" style="border-radius: 15px; object-fit:cover">
+            </div>  
+            <!--End-->
+        </div>
+    </section>
+
+    <section style="display:flex; flex-direction: column; padding:50px 20px; background: #304352; font-family: 'K2D', sans-serif;">
+        <h1 style="font-size: 35px; color: white; margin-bottom: 25px; margin-left: 40px; font-weight: bold;">Appetizers</h1>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: flex-start; margin-left: 20px;">
+            
+            <div style="background:#E9ECEF; width: 350px; border-radius:20px; padding:20px; display:flex; flex-direction: column; align-items: center; box-sizing: border-box;">
+                <img class="menu-image-2" src="images/fries.png" alt="Loaded Fries" style="width: 100%; height: 220px; border-radius: 15px; object-fit: cover; margin-bottom: 15px;">
+                <div style="width: 100%; text-align: left;">
+                    <div style="font-size:28px; font-weight: bold; margin-bottom:5px;">LOADED FRIES</div>
+                    <div style="font-size:14px; line-height:1.4; min-height: 60px;">
+                        Semi-cut potato fries paired with our classic chicken tenders, drizzled with melted cheese.
+                    </div>
+                    <div style="font-size:32px; margin-top:30px;">Php 235</div>
+                </div>
+            </div>
+
+            <div style="background:#E9ECEF; width: 350px; border-radius:20px; padding:20px; display:flex; flex-direction: column; align-items: center; box-sizing: border-box;">
+                <img class="menu-image-2" src="images/onionrings.png" alt="Onion Rings" style="width: 100%; height: 220px; border-radius: 15px; object-fit: cover; margin-bottom: 15px; ">
+                <div style="width: 100%; text-align: center;">
+                    <div style="font-size:28px; font-weight: bold; margin-bottom:5px;">ONION RINGS</div>
+                    <div style="font-size:14px; line-height:1.4; min-height: 60px;">
+                        Circular cut onions, deep fried with olive oil, until crispy and golden brown.
+                    </div>
+                    <div style="font-size:32px; margin-top:30px; text-align: right;">Php 200</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section style="display:flex; align-items:center; justify-content:left; gap:0px; padding:50px 20px; flex-wrap:wrap; text-align:justify;">
+        <div>
+            <h1 style="font: size 35px;; margin-bottom:12px; margin-left:25px; font-family: K2D; font-weight: bold;">Drinks/Beverages</h1>
+            <!--Lemon Iced Tea-->
+            <div style="background:#D9D9D9; margin:0 40px 30px 40px; border-radius:20px; padding:25px; display:flex; align-items:center; gap:25px;">
+                <img class="menu-image" src="images/icedtea.png" alt="Lemon Iced Tea" width="220" style="border-radius: 15px; object-fit:cover">
+                <div style="flex:1;">
+                    <div style="font-size:35px; font-weight:6px; margin-bottom:10px; font-family: K2D; padding-top:40px">LEMON ICED TEA</div>
+                        <div style="font-size:16px; max-width:500px; line-height:1.5; font-family: K2D;">
+                            Tea and sugar.
+                        </div>  
+                        <div style="font-size:35px; margin-top:40px; font-family: K2D; text-align: right;">Php 105</div>
+                    </div>  
+                </div>
+            </div>
+            <!--Raspberry Punch-->
+            <div style="background:#D9D9D9; margin:0 40px 40px 40px; border-radius:20px; padding:25px; display:flex; align-items:center; gap:25px; justify-content:space-between;">
+                <div style="flex:1;">   
+                    <div style="font-size:35px; font-weight:6px; margin-bottom:10px; font-family: K2D; padding-top:40px">RASPBERRY PUNCH</div>
+                        <div style="font-size:16px; max-width:500px; line-height:1.5; font-family: K2D;">
+                            Refreshing, squeezed raspberry, mixed with<br>carbonated water and sugar.
+                        </div>
+                        <div style="font-size:35px; margin-top:40px; font-family: K2D; text-align: left;">Php 105</div>
+                </div>
+                <img class="menu-image" src="images/raspberry.png" alt="Raspberry Punch" width="220" style="border-radius: 15px; object-fit:cover">
+            </div>  
+            <!--End-->
+        </div>
+    </section>
+
+    <section style="display:flex; flex-direction: column; padding:50px 20px; background: #304352; font-family: 'K2D', sans-serif;">
+        <h1 style="font-size: 35px; color: white; margin-bottom: 25px; margin-left: 40px; font-weight: bold;">Desserts</h1>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: flex-start; margin-left: 20px;">
+        
+            <!--Tiramisu-->
+            <div style="background:#E9ECEF; width: 350px; border-radius:20px; padding:20px; display:flex; flex-direction: column; align-items: center; box-sizing: border-box;">
+                <img class="menu-image-2" src="images/tiramisu.png" alt="Tiramisu" style="width: 100%; height: 220px; border-radius: 15px; object-fit: cover; margin-bottom: 15px;">
+                <div style="width: 100%; text-align: left;">
+                    <div class="dessertName">TIRAMISU</div>
+                    <div style="font-size:14px; line-height:1.4; min-height: 60px;">
+                        Layers of espresso-soaked ladyfingers with  Mascarpone cream, finished with a sprinkle of cocoa powder.
+                    </div>
+                    <div style="font-size:32px; margin-top:30px;">Php 235</div>
+                </div>
+            </div>
+
+            <!--Brownie Fudge-->
+            <div style="background:#E9ECEF; width: 350px; border-radius:20px; padding:20px; display:flex; flex-direction: column; align-items: center; box-sizing: border-box;">
+                <img class="menu-image-2" src="images/fudge.png" alt="Brownie Fudge" style="width: 100%; height: 220px; border-radius: 15px; object-fit: cover; margin-bottom: 15px; ">
+                <div style="width: 100%; text-align: center;">
+                    <div class="dessertName">BROWNIE FUDGE</div>
+                    <div style="font-size:14px; line-height:1.4; min-height: 60px;">
+                        Rich, fudgy, chocolate brownies<br>drizzled with warm spiced caramel,<br>infused with cinnamon. 
+                    </div>
+                    <div style="font-size:32px; margin-top:30px; text-align: right;">Php 200</div>
+                </div>
+            </div>
+            <!--End-->
+        </div>
+    </section>
+
+    <footer>
+        <p>© GRECIAN'S LODGE 2026 • All Rights Reserved</p>
+    </footer>
+    <script src="menu.js"></script>
+</body>
+</html>        

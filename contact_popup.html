@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+        body {
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #FFFFFF;
+            color: #000000;
+            padding:5px;
+            text-align: center;
+            font-size: 20px;
+        } 
+
+        nav {
+            background: #D9D9D9;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+               nav a {
+            color: #000000;
+            text-decoration: none;
+            margin: 0 45px;
+            font-weight: bold;
+            font-size: large
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color:#491c02
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #304352;
+            color: white;
+
+        }
+        button {
+            padding: 10px 15px;
+            background: #00c3ff;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0099cc;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Ensures the body covers the full screen height */
+            margin: 0;
+        }
+
+        .main {
+            flex: 1; /* This pushes the footer down by taking up all available space */
+        }
+    </style>
+    </head>
+    <body style="height: 300px; overflow: hidden;">
+        <div style="text-align: center; padding: 15px; height: 310px" class="main">
+            <form onsubmit="submit()" id="contactForm">
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <br>
+                <div>
+                    <label for="age">Age:</label>
+                    <input type="number" min=1 step=1 id="age" name="age">
+                </div>
+                <br>
+                <div>
+                    <label for="nickname">Nickname:</label>
+                    <input type="text" id="nickname" name="nickname">
+                </div>
+                <br>
+                <button type="submit" id="submitForm">Submit</button>
+            </form>
+        </div>
+    <p id="message"></p>
+
+    <footer>
+        <p>© GRECIAN'S LODGE 2026 • All Rights Reserved</p>
+    </footer>
+
+    <script src="contact.js"></script>
+    </body>
+
+    
+</html>
+
+

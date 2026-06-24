@@ -1,0 +1,19 @@
+nav{
+    background:#dcdcdc; 
+    font-family: 'K2D';
+}
+
+nav > ul{
+    display:flex; 
+    justify-content:center; 
+    list-style:none; 
+    margin:0; 
+    padding:0;
+}
+
+
+.nav-item{
+    padding:14px 26px; 
+    font-size:14px; 
+    letter-spacing:1px;
+}
